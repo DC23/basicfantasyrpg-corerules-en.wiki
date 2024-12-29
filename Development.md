@@ -1,4 +1,4 @@
-# Compendium Management
+## Compendium Management
 
 Management of Compendium files for Foundry v12+ requires a new approach due to changes in the database format to LevelDB. This is well documented on the [Community Wiki](https://foundryvtt.wiki/en/development/api/CompendiumCollection).
 
